@@ -4,8 +4,6 @@
 
 <p align="center">   A luxury digital invitation designer that transforms ordinary invitations into interactive experiences. </p>
 
-<p align="center">   <img src="assets/bride-poster.jpg" alt="InviLove wedding invitation artwork" width="600"> </p>
-
 ---
 
 ## 💌 About InviLove
